@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AERIS | Next-Gen E-Commerce</title>
+    <!-- Modern Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Ionicons for Icons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <ion-icon name="planet"></ion-icon> AERIS
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#" class="active">Discover</a></li>
+                <li><a href="#">Trending</a></li>
+                <li><a href="#">Categories</a></li>
+                <li><a href="#">Collections</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <div class="search-bar">
+                    <ion-icon name="search-outline"></ion-icon>
+                    <input type="text" placeholder="Search with AI... Try 'Running shoes for winter'" id="ai-search">
+                    <button class="btn-icon" title="Voice Search" id="voice-btn">
+                        <ion-icon name="mic-outline"></ion-icon>
+                    </button>
+                </div>
+
+                <button class="btn-icon theme-toggle" id="theme-toggle" title="Toggle Theme">
+                    <ion-icon name="sunny-outline"></ion-icon>
+                </button>
+
+                <a href="#" class="btn-icon cart-icon">
+                    <ion-icon name="bag-handle-outline"></ion-icon>
+                    <span class="cart-badge" id="cart-count">0</span>
+                </a>
+
+                <a href="#" class="btn-icon">
+                    <ion-icon name="person-circle-outline"></ion-icon>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <h1>Step Into The <br> Future Of Style.</h1>
+                <p>AI-curated recommendations, immersive AR previews, and a seamless checkout experience. Redefine how
+                    you shop.</p>
+                <div class="hero-actions">
+                    <button class="btn btn-primary">Shop Now</button>
+                    <button class="btn btn-secondary">
+                        <ion-icon name="cube-outline"></ion-icon> Try in AR
+                    </button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-image-wrapper">
+                    <img src="hero.png" alt="AERIS Future Sneaker">
+                </div>
+                <div class="floating-badge badge-top">
+                    <ion-icon name="sparkles" style="color: var(--accent-color); font-size: 1.5rem;"></ion-icon>
+                    <div>
+                        <div style="font-weight: 700; font-size: 0.9rem;">AI Match</div>
+                        <div style="font-size: 0.75rem; color: var(--text-secondary);">98% for you</div>
+                    </div>
+                </div>
+                <div class="floating-badge badge-bottom">
+                    <ion-icon name="trending-up" style="color: #10b981; font-size: 1.5rem;"></ion-icon>
+                    <div>
+                        <div style="font-weight: 700; font-size: 0.9rem;">Trending</div>
+                        <div style="font-size: 0.75rem; color: var(--text-secondary);">#1 in Footwear</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="container">
+        <div class="features-grid">
+            <div class="feature-card">
+                <ion-icon name="color-wand" class="feature-icon"></ion-icon>
+                <h3>AI Curated</h3>
+                <p>Personalized feeds based on your style preferences and behavior.</p>
+            </div>
+            <div class="feature-card">
+                <ion-icon name="cube" class="feature-icon"></ion-icon>
+                <h3>AR Previews</h3>
+                <p>Try before you buy with augmented reality integration.</p>
+            </div>
+            <div class="feature-card">
+                <ion-icon name="flash" class="feature-icon"></ion-icon>
+                <h3>One-Click Checkout</h3>
+                <p>Seamlessly purchase items without the hassle of long forms.</p>
+            </div>
+            <div class="feature-card">
+                <ion-icon name="shield-checkmark" class="feature-icon"></ion-icon>
+                <h3>Secure Ecosystem</h3>
+                <p>Bank-grade security and fraud protection on every order.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="container" style="padding-bottom: 5rem;">
+        <div class="section-header">
+            <div>
+                <span class="section-subtitle">Specially For You</span>
+                <h2 class="section-title">Trending Now</h2>
+            </div>
+            <button class="btn"
+                style="border: 1px solid var(--border-color); background: transparent; color: var(--text-primary);">View
+                All</button>
+        </div>
+
+        <div class="product-grid" id="product-container">
+            <!-- Products injected by JS -->
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="#" class="logo" style="margin-bottom: 1rem;">
+                    <ion-icon name="planet"></ion-icon> AERIS
+                </a>
+                <p style="color: var(--text-secondary); margin-bottom: 1.5rem; max-width: 300px;">The next generation of
+                    e-commerce. Fast, secure, and powered by artificial intelligence.</p>
+                <div style="display: flex; gap: 1rem;">
+                    <a href="#" class="btn-icon"><ion-icon name="logo-twitter"></ion-icon></a>
+                    <a href="#" class="btn-icon"><ion-icon name="logo-instagram"></ion-icon></a>
+                    <a href="#" class="btn-icon"><ion-icon name="logo-discord"></ion-icon></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Shop</h4>
+                <div class="footer-links">
+                    <a href="#">New Arrivals</a>
+                    <a href="#">Trending</a>
+                    <a href="#">Collections</a>
+                    <a href="#">Sale</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Support</h4>
+                <div class="footer-links">
+                    <a href="#">Help Center</a>
+                    <a href="#">Track Order</a>
+                    <a href="#">Returns & Refunds</a>
+                    <a href="#">Contact Us</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <div class="footer-links">
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 AERIS Platform. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- AR Modal -->
+    <div class="modal-overlay" id="ar-modal">
+        <div class="modal-content">
+            <button class="modal-close" id="close-ar"><ion-icon name="close"></ion-icon></button>
+            <h2 style="margin-bottom: 1rem;">AR Preview Initializing...</h2>
+            <div
+                style="width: 100%; height: 400px; background: var(--bg-secondary); border-radius: 12px; display: flex; align-items: center; justify-content: center; border: 1px dashed var(--border-color);">
+                <div style="text-align: center;">
+                    <ion-icon name="scan-circle-outline"
+                        style="font-size: 4rem; color: var(--accent-color); margin-bottom: 1rem; animation: float 2s infinite;"></ion-icon>
+                    <p>Grant camera permissions to view this item in your space.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container"
+        style="position: fixed; bottom: 2rem; right: 2rem; z-index: 9999; display: flex; flex-direction: column; gap: 1rem;">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
